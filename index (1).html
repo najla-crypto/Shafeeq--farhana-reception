@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f0df">
+<title>Shafeeq & Farhana | Wedding Reception</title>
+<style>
+:root{--gold:#b28a42;--deep:#755522;--ivory:#fbf7ed;--ink:#3c2d19}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Georgia,'Times New Roman',serif;text-align:center}
+body:before{content:"";position:fixed;inset:12px;border:1px solid #c9a96c;pointer-events:none;z-index:5}
+section{padding:76px 22px;position:relative}.hero{min-height:100vh;display:grid;place-items:center;padding:36px 24px}
+.arch{width:min(100%,560px);padding:52px 25px 44px;border:2px solid var(--gold);border-radius:48% 48% 8px 8px/28% 28% 8px 8px;outline:1px solid #d9c18f;outline-offset:7px;background:linear-gradient(145deg,#fffdf7,#f4ead4);box-shadow:0 18px 55px #7d60251c;position:relative}
+.orn{color:var(--gold);font-size:24px;letter-spacing:9px}.bism{font-size:27px;color:var(--deep);margin:24px 0}.small{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:#8b713f}
+h1{font-size:clamp(38px,10vw,66px);font-weight:400;line-height:1.12;margin:20px 0 10px;color:#765729}
+.amp{font-style:italic;color:#b28a42;font-size:30px}.sub{font:12px Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;margin-top:22px;color:#8d7449}
+.envelope-wrap{position:fixed;inset:0;background:#20180eeb;z-index:10;display:grid;place-items:center;padding:25px;transition:opacity .8s,visibility .8s}
+.envelope-wrap.opened{opacity:0;visibility:hidden;pointer-events:none}.envelope{width:min(88vw,390px);height:245px;position:relative;cursor:pointer;filter:drop-shadow(0 15px 25px #0007);background:#e8d5ad;border:1px solid #c5a365}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#d7bd8b 50%) left/50% 100% no-repeat,linear-gradient(215deg,transparent 49%,#ddc698 50%) right/50% 100% no-repeat}
+.flap{position:absolute;top:0;left:0;width:100%;height:55%;background:#f2e4c5;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:2;border-top:1px solid #b18c50}
+.seal{position:absolute;z-index:3;top:44%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#d9bd78,#9e7430);display:grid;place-items:center;color:#fff8e6;font-size:19px;border:2px solid #f3e4bd}
+.envelope.open .flap{transform:rotateX(180deg)}.tap{color:#f8edda;margin-top:25px;font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.rule{width:90px;height:1px;background:var(--gold);margin:25px auto}.section-title{font-size:32px;font-weight:400;color:#795b2c;margin:0 0 18px}.names{font-size:28px;color:#77582b}.parents{line-height:1.9;font-size:17px}.date{font-size:27px;color:#795b2c}.details{line-height:1.9;font-size:17px}.btn{display:inline-block;margin-top:20px;padding:13px 24px;border:1px solid var(--gold);color:var(--deep);text-decoration:none;font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.count{font-size:24px;color:#795b2c;letter-spacing:2px}.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.reveal.show{opacity:1;transform:none}
+.music{position:fixed;right:24px;bottom:24px;z-index:7;border:1px solid var(--gold);background:#fffaf0;color:var(--deep);border-radius:50%;width:48px;height:48px;font-size:19px}
+footer{padding:40px 15px 70px;color:#927849;font-size:14px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="envelope-wrap" id="cover">
+ <div><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open invitation"><div class="flap"></div><div class="seal">S ✧ F</div></div><div class="tap">Tap to open your invitation</div></div>
+</div>
+<section class="hero">
+ <div class="arch">
+  <div class="orn">✧ ❦ ✧</div>
+  <div class="bism">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+  <div class="small">Together with our families</div>
+  <h1>Shafeeq<br><span class="amp">&</span><br>Farhana</h1>
+  <div class="rule"></div><div class="sub">Wedding Reception</div><div class="orn" style="margin-top:28px">❧ ✧ ❧</div>
+ </div>
+</section>
+<section class="reveal">
+ <div class="section-title">With the blessings of our families</div><div class="rule"></div>
+ <div class="names">Shafeeq K. N</div><div class="parents">Son of Mr. K. K Navas<br>and Mrs. Fousiya Navas</div>
+ <div class="orn" style="margin:25px">✧</div>
+ <div class="names">Farhana Ayoob</div><div class="parents">Daughter of Ayoob P. M<br>and Faseehath Beevi</div>
+</section>
+<section class="reveal">
+ <div class="small">Joyfully invite you to celebrate</div><h2 class="section-title">Our Wedding Reception</h2><div class="rule"></div>
+ <div class="date">Sunday, 27 December 2026</div><p class="details">7:00 PM – 10:00 PM</p>
+ <div id="countdown" class="count">Counting down to our celebration…</div>
+</section>
+<section class="reveal">
+ <div class="small">We look forward to welcoming you</div><h2 class="section-title">Venue</h2><div class="rule"></div>
+ <div class="names">BEEYEMS ANNEXE CENTRE</div><p class="details">Thoppumpady</p>
+ <a class="btn" href="https://www.google.com/maps/search/?api=1&query=BEEYEMS+ANNEXE+CENTRE+Thoppumpady" target="_blank" rel="noopener">View Location</a>
+</section>
+<footer>With love and duas · Shafeeq & Farhana<br><span class="orn">✧ ❦ ✧</span></footer>
+<button class="music" id="musicBtn" aria-label="Toggle music">♫</button>
+<audio id="nasheed" loop preload="none" src="nasheed.mp3"></audio>
+<script>
+const cover=document.getElementById('cover'),env=document.getElementById('envelope'),audio=document.getElementById('nasheed');
+function openInvite(){env.classList.add('open');setTimeout(()=>cover.classList.add('opened'),500);audio.play().catch(()=>{});}
+env.addEventListener('click',openInvite);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openInvite();}});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const target=new Date('2026-12-27T19:00:00+05:30').getTime();
+function tick(){let d=target-Date.now();const el=document.getElementById('countdown');if(d<=0){el.textContent='The celebration day is here!';return;}let days=Math.floor(d/86400000),hours=Math.floor(d%86400000/3600000),mins=Math.floor(d%3600000/60000);el.textContent=days+' days · '+hours+' hours · '+mins+' minutes';}
+tick();setInterval(tick,60000);
+document.getElementById('musicBtn').addEventListener('click',()=>{if(audio.paused){audio.play().catch(()=>alert('Add a licensed nasheed file named nasheed.mp3 beside index.html.'));}else audio.pause();});
+</script>
+</body></html>
